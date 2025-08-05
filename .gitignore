@@ -1,0 +1,12 @@
+# Carpetas y archivos generados por Terraform
+infra/.terraform/
+infra/terraform.tfstate
+infra/terraform.tfstate.backup
+infra/.terraform.lock.hcl
+
+# Archivos de estado opcionales
+infra/crash.log
+infra/terraform.tfstate.*
+
+# Archivos de salida de planes
+infra/*.tfplan
